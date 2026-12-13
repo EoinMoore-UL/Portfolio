@@ -5,6 +5,8 @@ h2 {
 
 .contacts {
     display: grid;
+    gap: 1.5rem;
+    display: grid;
     place-items: center;
 }
 
@@ -20,8 +22,10 @@ h2 {
     color: #000000;
 }
 
-.contacts image {
-    size:0cap;
+.contacts img {
+    text-align: left;
+    width: 2rem;
+    height: 2rem;
 }
 
 .h2 {
