@@ -1,0 +1,45 @@
+
+.boxyboy {
+  width: 70%;
+  margin: auto;
+  padding: 30px;
+  font-size: larger;
+}
+
+.boxyboy h2 {
+  text-align: center;
+}
+
+.boxyboy img {
+  float: left;
+  width: 13rem;
+  height: 13rem;
+  flex: 0 0 7rem;
+  border-radius: 0.4rem;
+  object-fit: cover;
+}
+
+.project-card {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.project-card h3 {
+  width: 30rem;
+  width: 30rem;
+  margin: 0 0 0.5rem;
+}
+
+.project-card div {
+  align-content: center;
+}
+
+/* .project-card img {
+  width: 10rem;
+  height: 10rem;
+  flex: 0 0 7rem;
+  border-radius: 0.4rem;
+  object-fit: cover;
+} */

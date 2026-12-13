@@ -1,0 +1,90 @@
+
+.column {
+  grid-template-columns: auto auto;
+}
+
+.project-list {
+  width: 46%;
+  height: 600px;
+  margin-left: 4rem;
+  margin-top: 2rem;
+
+  display: grid;
+  float: left;
+  gap: 3rem;
+  overflow-y: auto;
+}
+
+.project-card {
+  max-width: 40rem;
+  min-width: 40rem;
+
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 95%;
+  padding: 1.25rem;
+  border: 2px solid currentColor;
+  border-radius: 0.75rem;
+  
+  color: black;
+  background-color: whitesmoke;
+  text-decoration: none;
+}
+
+.project-card:hover {
+  transform: translateX(0.5rem);
+}
+
+.project-card h2 {
+  width: 30rem;
+  width: 30rem;
+  margin: 0 0 0.5rem;
+}
+
+.project-card p {
+  max-width: 25rem;
+  margin: 0;
+  text-align: center;
+}
+
+.project-card div {
+  align-content: center;
+  margin: 3rem;
+  width: auto;
+}
+
+.project-card img {
+  width: 7rem;
+  height: 7rem;
+  flex: 0 0 7rem;
+  border-radius: 0.4rem;
+  object-fit: cover;
+}
+
+.project-details {
+  height: 600px;
+  width: 45%;
+  float: right;
+  border-radius: 0.75rem;
+  background-color: rgb(58, 57, 57);
+  margin-right: 4rem;
+  margin-top: 2rem;
+  color: black;
+}
+
+.project-details div {
+  height: 530px;
+  height: 530px;
+  margin: 2rem;
+  background-color: lightblue;
+}
+
+.project-details p {
+  margin: 2rem;
+}
+
+.project-details h2 {
+  margin: 2rem;
+}
