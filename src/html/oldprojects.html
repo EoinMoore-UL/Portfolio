@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Portfolio</title>
+	<link rel="stylesheet" href="../css/basics.css">
+    <link rel="stylesheet" href="../css/projects.css">
+</head>
+<body>
+    <div class="topnav">
+        <a href="index.html">Home</a>
+        <a class="active" href="projects.html">Projects</a>
+        <a href="contacts.html">Contacts</a>
+    </div>
+    <div class="column">
+        <div class="project-list" aria-label="Projects">
+            <a class="project-card" href="https://no.ie" onmouseover="showDetails(this)" onmouseout="hideDetails()">
+                <img class="project-image" src="../../assets/images/GitHub.png" alt="GitHub">
+                <div>
+                    <h2>RoboWare</h2>
+                    <p>
+                        A configurable way of running Robocode Tournaments.
+                    </p>
+                </div>
+            </a>
+            <a class="project-card" href="https://no.ie" onmouseover="showDetails(this)" onmouseout="hideDetails()">
+                <img class="project-image" src="../../assets/images/GitHub.png" alt="GitHub">
+                <div>
+                    <h2>Astro GameDev</h2>
+                    <p>
+                        A site made with Astro to display my games I've developed.
+                    </p>
+                </div>
+            </a>
+            <a class="project-card" href="https://no.ie" onmouseover="showDetails(this)" onmouseout="hideDetails()">
+                <img class="project-image" src="../../assets/images/GitHub.png" alt="GitHub">
+                <div>
+                    <h2>TWAG</h2>
+                    <p>
+                        A small Tower Defence game made for the UL GameDev society's Autumn 2026 Game Jam.
+                    </p>
+                </div>
+            </a>
+            <a class="project-card" href="https://no.ie" onmouseover="showDetails(this)" onmouseout="hideDetails()">
+                <img class="project-image" src="../../assets/images/GitHub.png" alt="GitHub">
+                <div>
+                    <h2>Shifting Hands</h2>
+                    <p>
+                        A small deck-builder game to learn the Godot Engine.
+                    </p>
+                </div>
+            </a>
+        </div>
+
+        <div class="project-details">
+            <div id="details">
+                <h2></h2>
+                <p>
+
+                </p>
+            </div>
+        </div>
+    </div>
+
+<script>
+    const detailsContent = document.getElementById("details");
+
+    function showDetails(p) {
+        detailsContent.hidden = false
+        const title = p.querySelector("h2");
+        const description = "";
+        detailsContent.querySelector("h2").textContent = title.textContent;
+        detailsContent.querySelector("p").textContent = description.textContent;
+    }
+
+    // function hideDetails() {
+    //     detailsContent.hidden = true;
+    // }
+    
+</script>
+
+</body>
+</html>
