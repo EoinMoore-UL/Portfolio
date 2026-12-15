@@ -10,6 +10,10 @@ h2 {
     place-items: center;
 }
 
+.contacts a:hover {
+    transform: scale(1.01);
+}
+
 .contacts a {
     width: 480px;
     background-color: orange;
